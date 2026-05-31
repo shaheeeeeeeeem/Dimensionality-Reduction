@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environments
+.venv/
+venv/
+env/
+
+# Generated data and model artifacts
+*.mmap
+*.pkl
+*.joblib
+*.npy
+*.npz
+
+# Large/local dataset contents
+datasets/*
+!datasets/.gitkeep
+models/*
+!models/.gitkeep
